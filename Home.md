@@ -9,6 +9,9 @@
 * [Pexels](https://www.pexels.com/)
 * [Unsplash](https://unsplash.com/)
 
+## Graphic Design Help
+* [Coolors.co](https://coolors.co/app) - Color palette generation tool
+
 ## Code formatting utilities 
 * [Code Beautify](https://codebeautify.org/) - Code formatting, validation, file conversion, and more
 * [Redgate SQL Prompt](http://formatsql.com) - Including an online version
