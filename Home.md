@@ -1,9 +1,20 @@
 # Blogger Resources
-* [Code Beautify - Code formatting, validation, file conversion, and more](https://codebeautify.org/)
+
+## Graphics, icons, glyphs, etc
 * [Microsoft Azure official icons & glyphs](https://azure.microsoft.com/en-us/patterns/styles/glyphs-icons/)
-* [Mockaroo - Mock data creation](https://mockaroo.com/)
+* [Font Awesome](fontawesome.com) - Get vector icons and social logos 
 
 ## Stock Photos
 * [Pablo](https://pablo.buffer.com/app)
 * [Pexels](https://www.pexels.com/)
 * [Unsplash](https://unsplash.com/)
+
+## Code formatting utilities 
+* [Code Beautify](https://codebeautify.org/) - Code formatting, validation, file conversion, and more
+* [Redgate SQL Prompt](http://formatsql.com) - Including an online version
+
+## Demo data repositories & Mock data creation
+* [Mockaroo](https://mockaroo.com/) - Mock data creation
+* Stack Exchange Database
+** [Official data dump on Archive.org](https://archive.org/details/stackexchange) - You'll need to do some work to import this
+** [SQL Server database version of the data dump as a torrent](https://www.brentozar.com/archive/2015/10/how-to-download-the-stack-overflow-database-via-bittorrent/) - Brent Ozar's turned this into a SQL Server database so you don't have to
