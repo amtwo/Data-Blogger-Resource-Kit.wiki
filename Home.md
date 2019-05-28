@@ -19,6 +19,8 @@
 * [Redgate SQL Prompt](http://formatsql.com) - Including an online version
 
 ## Demo data repositories & Mock data creation
+* [Bob Ross painting subject data](https://github.com/fivethirtyeight/data/tree/master/bob-ross) - Data behind [A Statistical Analysis of the Work of Bob Ross](https://fivethirtyeight.com/features/a-statistical-analysis-of-the-work-of-bob-ross/).
+* [Five Thirty Eight data archive](https://data.fivethirtyeight.com/) - Sata and code behind some of FiveThirtyEight articles and graphics
 * [Mockaroo](https://mockaroo.com/) - Mock data creation
 * Stack Exchange Database
    * [Official data dump on Archive.org](https://archive.org/details/stackexchange) - You'll need to do some work to import this
