@@ -14,6 +14,10 @@
 ## Graphic Design Help
 * [Coolors.co](https://coolors.co/app) - Color palette generation tool
 
+## PowerPoint slides
+* [Gapminder](https://www.gapminder.org/)
+   * [Gapminder Slides] (https://drive.google.com/drive/folders/0B9jWD65HiLUnTTJNQ3Bna2w2blU)
+
 ## Code formatting utilities 
 * [Code Beautify](https://codebeautify.org/) - Code formatting, validation, file conversion, and more
 * [Redgate SQL Prompt](http://formatsql.com) - Including an online version
@@ -22,8 +26,7 @@
 * [Bob Ross painting subject data](https://github.com/fivethirtyeight/data/tree/master/bob-ross) - Data behind [A Statistical Analysis of the Work of Bob Ross](https://fivethirtyeight.com/features/a-statistical-analysis-of-the-work-of-bob-ross/).
 * [Five Thirty Eight data archive](https://data.fivethirtyeight.com/) - Sata and code behind some of FiveThirtyEight articles and graphics
 * [Gapminder](https://www.gapminder.org/)
-   * [Google Drive](https://drive.google.com/drive/folders/0B3DxAuXLkRM6flhmblg2WkhFSnVLQ1dTdFNkellTN0ZTa0RhTXA3dFUtcDhZd2ZQUU1HazQ)
-   * [Downloads page](https://www.gapminder.org/downloads/)
+   * [Gapminder raw data](https://drive.google.com/drive/folders/1r37tuRG3SEZ_tKIuqtnX_N9dqH3aRoQB)
 * [Mockaroo](https://mockaroo.com/) - Mock data creation
 * Stack Exchange Database
    * [Official data dump on Archive.org](https://archive.org/details/stackexchange) - You'll need to do some work to import this
