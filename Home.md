@@ -27,6 +27,7 @@
 * [Five Thirty Eight data archive](https://data.fivethirtyeight.com/) - Sata and code behind some of FiveThirtyEight articles and graphics
 * [Gapminder](https://www.gapminder.org/)
    * [Gapminder raw data](https://drive.google.com/drive/folders/1r37tuRG3SEZ_tKIuqtnX_N9dqH3aRoQB)
+* [Kaggle](https://www.kaggle.com/datasets)
 * [Mockaroo](https://mockaroo.com/) - Mock data creation
 * Stack Exchange Database
    * [Official data dump on Archive.org](https://archive.org/details/stackexchange) - You'll need to do some work to import this
