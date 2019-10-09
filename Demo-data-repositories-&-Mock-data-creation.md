@@ -1,4 +1,3 @@
-## Demo data repositories & Mock data creation
 * Government open data
    * [Census.gov](https://www.census.gov/data/tables.html) - US Census data
    * [Data.gov](https://www.data.gov/) - US Government open data
