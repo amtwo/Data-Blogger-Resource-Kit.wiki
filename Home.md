@@ -23,7 +23,7 @@
 * [Redgate SQL Prompt](http://formatsql.com) - Including an online version
 
 ## Demo data repositories & Mock data creation
-* More data [here](/resources/mock-demo-data.md)
+* More data [here](/amtwo/Data-Blogger-Resource-Kit/wiki/resources/mock-demo-data.md)
 * Government open data
    * [Census.gov](https://www.census.gov/data/tables.html) - US Census data
    * [Data.gov](https://www.data.gov/) - US Government open data
