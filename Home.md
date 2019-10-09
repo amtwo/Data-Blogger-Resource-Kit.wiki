@@ -4,24 +4,24 @@
 <table>
    <tr align="center">
       <td><a href="graphics-glyphs"><img src="img/icons-200x200.png" alt="icons"></a><br>
-            <h2><a href="resources/graphics-glyphs">Graphics, icons, glyphs, etc</a></h2>
+            <h2><a href="graphics-glyphs">Graphics, icons, glyphs, etc</a></h2>
       </td>
-      <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/stock-photos.md"><img src="img/camera-200x200.png" alt="stock photos"></a><br>
-            <h2><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/stock-photos.md">Stock photo sites</a></h2>
+      <td><a href="stock-photos"><img src="img/camera-200x200.png" alt="stock photos"></a><br>
+            <h2><a href="stock-photos">Stock photo sites</a></h2>
       </td>
-      <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/graphic-design.md"><img src="img/pen-200x200.png" alt="graphic design"></a><br>
-            <h2><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/graphic-design.md">Graphic design help</a></h2>
+      <td><a href="graphic-design"><img src="img/pen-200x200.png" alt="graphic design"></a><br>
+            <h2><a href="graphic-design">Graphic design help</a></h2>
       </td>
    </tr>
    <tr align="center">
-      <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/graphic-design.md"><img src="img/ppt-200x200.png" alt="powerpoint"></a><br>
-            <h2><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/graphic-design.md">PowerPoint slides</a></h2>
+      <td><a href="graphic-design"><img src="img/ppt-200x200.png" alt="powerpoint"></a><br>
+            <h2><a href="graphic-design">PowerPoint slides</a></h2>
       </td>
-      <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/code-utilities.md"><img src="img/code-200x200.png" alt="code"></a><br>
-            <h2><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/code-utilities.md">Code utilities</a></h2>
+      <td><a href="code-utilities"><img src="img/code-200x200.png" alt="code"></a><br>
+            <h2><a href="code-utilities">Code utilities</a></h2>
       </td>
-      <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/mock-demo-data.md"><img src="img/database-200x200.png" alt="demo data"></a><br>
-            <h2><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/mock-demo-data.md">Demo & mock data</a></h2>
+      <td><a href="mock-demo-data"><img src="img/database-200x200.png" alt="demo data"></a><br>
+            <h2><a href="mock-demo-data">Demo & mock data</a></h2>
       </td>
    </tr>
 </table>
