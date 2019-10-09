@@ -5,6 +5,7 @@
    * [Data.gov.uk](https://data.gov.uk/) - UK Government open data
    * [EU Open Data Portal](http://data.europa.eu/euodp/en/data/) - European Union open data
    * [Healthdata.gov](https://healthdata.gov/) - US healthcare data including claim-level Medicare data, epidemiology and population statistics
+   * [Library of Congress](https://www.loc.gov/free-to-use/?loclr=twloc) - US Library of Congress free to use/reuse data sets
    * [Analyze Boston](https://data.boston.gov/) - Boston, MA, USA open data hub
    * [Cambridge, MA, USA open data](https://data.cambridgema.gov/browse)
 * [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) - Repo linking to many other public data set repositories
