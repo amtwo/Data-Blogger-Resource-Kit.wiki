@@ -1,5 +1,6 @@
 * Government open data
    * [Census.gov](https://www.census.gov/data/tables.html) - US Census data
+   * [Crime Data Explorer](https://crime-data-explorer.fr.cloud.gov/) - US FBI Crime Data information
    * [Data.gov](https://www.data.gov/) - US Government open data
    * [Data.gov.uk](https://data.gov.uk/) - UK Government open data
    * [EU Open Data Portal](http://data.europa.eu/euodp/en/data/) - European Union open data
