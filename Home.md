@@ -3,8 +3,8 @@
 
 <table>
    <tr align="center">
-      <td><a href="graphics-glyphs.md"><img src="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/img/icons-200x200.png" alt="icons"></a><br>
-            <h2><a href="graphics-glyphs.md">Graphics, icons, glyphs, etc</a></h2>
+      <td><a href="graphics-glyphs"><img src="https://github.com/amtwo/Data-Blogger-Resource-Kit/blob/master/wiki/img/icons-200x200.png?raw=true" alt="icons"></a><br>
+            <h2><a href="graphics-glyphs">Graphics, icons, glyphs, etc</a></h2>
       </td>
       <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/stock-photos.md"><img src="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/img/camera-200x200.png" alt="stock photos"></a><br>
             <h2><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/stock-photos.md">Stock photo sites</a></h2>
