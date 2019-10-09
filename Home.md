@@ -24,4 +24,11 @@
             <h2><a href="Demo-data-repositories-&-Mock-data-creation">Demo & mock data</a></h2>
       </td>
    </tr>
+   <tr>
+      <td>&nbsp;</tr>
+      <td><a href="Hosting-resources"><img src="img/server-200x200.png" alt="hosting resources"></a><br>
+            <h2><a href="Hosting-resources">Hosting Resources</a></h2>
+      </td>
+      <td>&nbsp;</tr>
+   </tr>
 </table>
