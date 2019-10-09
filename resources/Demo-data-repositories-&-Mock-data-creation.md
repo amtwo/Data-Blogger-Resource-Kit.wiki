@@ -19,8 +19,10 @@
 * [Kaggle](https://www.kaggle.com/datasets)
 * [Microsoft Research open data](https://msropendata.com/) - A collection of free datasets from Microsoft Research to advance state-of-the-art research in areas such as natural language processing, computer vision, and domain specific sciences
 * [Mockaroo](https://mockaroo.com/) - Mock data creation
+* [Makeover Monday](https://www.makeovermonday.co.uk/data/)
 * [Pew Research Dataset](https://www.pewinternet.org/datasets/)
 * [Reddit /r/datasets](https://www.reddit.com/r/datasets/)
+* [Sports Viz Sunday](https://www.sportsvizsunday.com/data) - data sets from previous Sports Viz Sunday challenges
 * Stack Exchange Database
    * [Official data dump on Archive.org](https://archive.org/details/stackexchange) - You'll need to do some work to import this
    * [SQL Server database version of the data dump as a torrent](https://www.brentozar.com/archive/2015/10/how-to-download-the-stack-overflow-database-via-bittorrent/) - Brent Ozar's turned this into a SQL Server database so you don't have to
