@@ -3,7 +3,7 @@
 
 <table>
    <tr align="center">
-      <td><a href="resources/graphics-glyphs"><img src="img/icons-200x200.png" alt="icons"></a><br>
+      <td><a href="graphics-glyphs"><img src="img/icons-200x200.png" alt="icons"></a><br>
             <h2><a href="resources/graphics-glyphs">Graphics, icons, glyphs, etc</a></h2>
       </td>
       <td><a href="https://github.com/amtwo/Data-Blogger-Resource-Kit/tree/master/wiki/resources/stock-photos.md"><img src="img/camera-200x200.png" alt="stock photos"></a><br>
